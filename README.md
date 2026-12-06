@@ -5,7 +5,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Cherub%20Bea%20Bocobo&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Database%20%26%20Software%20Enthusiast&descAlignY=60&descSize=16" alt="Cherub Bea Bocobo banner" />
 
 <!-- Upload your formal photo to this repository as photo.jpg -->
-<img src="photo.jpg" alt="Cherub Bea Abrera Bocobo" width="170" />
+<img src="photo.jpeg" alt="Cherub Bea Abrera Bocobo" width="170" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2C9FD6&center=true&vCenter=true&width=620&lines=Turning+complex+problems+into+elegant+solutions;Database+management+%7C+Java+%7C+JavaScript;DOST-SEI+Scholar+%F0%9F%8E%93;Open+to+internships+and+entry-level+roles" alt="Typing intro" /></a>
 
