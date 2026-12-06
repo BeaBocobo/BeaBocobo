@@ -16,7 +16,7 @@
 
 ---
 
-## 👩‍💻 About Me
+##  About Me
 
 Hi! I'm **Cherub Bea Abrera Bocobo**, a Computer Science student at New Era University with a flair for coding and database management. I thrive on tackling complex problems and crafting elegant solutions, whether that means designing a clean database schema, writing a precise SQL query, or sketching a user-friendly interface.
 
