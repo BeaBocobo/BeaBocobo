@@ -4,10 +4,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Cherub%20Bea%20Bocobo&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Database%20and%20Software%20Enthusiast&descAlignY=60&descSize=16" alt="Cherub Bea Bocobo banner" />
 
-<!-- Upload your formal photo to this repository as photo.jpg -->
-<img src="photo.jpeg" alt="Cherub Bea Abrera Bocobo" width="170" />
 
-# Hi, I'm Cherub Bea Abrera Bocobo 👋
+# Hi, I'm Cherub Bea Abrera Bocobo 
 ### Computer Science Student | Database & Software Enthusiast
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2C9FD6&center=true&vCenter=true&width=620&lines=Turning+complex+problems+into+elegant+solutions;Database+management+%7C+Java+%7C+JavaScript;DOST-SEI+Scholar+%F0%9F%8E%93;Open+to+internships+and+entry-level+roles" alt="Typing intro" /></a>
@@ -27,14 +25,14 @@ Hi! I'm **Cherub Bea Abrera Bocobo**, a Computer Science student at New Era Univ
 I'm a **DOST-SEI scholar**, which means I'm used to high expectations, consistent performance, and delivering results.
 
 **What you get when you work with me:**
-- 🧠 A fast learner who enjoys hard problems
-- 🗄️ A solid foundation in relational databases and SQL
-- 🎨 An eye for design, with hands-on UI/UX work on a team ERP project
-- 🤝 A collaborative teammate who communicates clearly and meets deadlines
+-  A fast learner who enjoys hard problems
+-  A solid foundation in relational databases and SQL
+-  An eye for design, with hands-on UI/UX work on a team ERP project
+-  A collaborative teammate who communicates clearly and meets deadlines
 
 ---
 
-## 🚀 Featured Work
+##  Featured Work
 
 | Project | What I did | Tech |
 |---|---|---|
@@ -44,7 +42,7 @@ I'm a **DOST-SEI scholar**, which means I'm used to high expectations, consisten
 
 ---
 
-## 🎓 Education
+##  Education
 
 **BS Computer Science**
 New Era University
@@ -52,16 +50,16 @@ New Era University
 
 ---
 
-## 📜 Certifications
+##  Certifications
 
-- 🏅 [Oracle Cloud Infrastructure 2026 AI Certified Foundations Associate]([https://REPLACE-WITH-YOUR-CERTIFICATE-LINK](https://catalog-education.oracle.com/pls/certview/sharebadge?id=29AD3E85DAF2BA3EFA6317BC8E520748321BF01DA58ED8A3B0314911FB6F7A05))
-- 🏅 [Oracle Cloud Infrastructure 2026 Certified Foundations Associate]([https://REPLACE-WITH-YOUR-CERTIFICATE-LINK](https://catalog-education.oracle.com/pls/certview/sharebadge?id=5886BBB2ADE23CC77E4089887BCEFBF684B2E4194E0E320013D08F9776FAA994))
-- 🏅 [Oracle 2026 AI Database Certified Foundations Associate]([https://REPLACE-WITH-YOUR-CERTIFICATE-LINK](https://catalog-education.oracle.com/pls/certview/sharebadge?id=3181E101B87118A2D6D2899D74D821B07F39CF42E55438F6C39352792F8B9543))
-- 🏅 [SQL and Relational Databases 101]([https://REPLACE-WITH-YOUR-CERTIFICATE-LINK](https://courses.cognitiveclass.ai/certificates/14b8d13c541b4713a92d390a70384745))
+-  [Oracle Cloud Infrastructure 2026 AI Certified Foundations Associate]([https://REPLACE-WITH-YOUR-CERTIFICATE-LINK](https://catalog-education.oracle.com/pls/certview/sharebadge?id=29AD3E85DAF2BA3EFA6317BC8E520748321BF01DA58ED8A3B0314911FB6F7A05))
+-  [Oracle Cloud Infrastructure 2026 Certified Foundations Associate]([https://REPLACE-WITH-YOUR-CERTIFICATE-LINK](https://catalog-education.oracle.com/pls/certview/sharebadge?id=5886BBB2ADE23CC77E4089887BCEFBF684B2E4194E0E320013D08F9776FAA994))
+-  [Oracle 2026 AI Database Certified Foundations Associate]([https://REPLACE-WITH-YOUR-CERTIFICATE-LINK](https://catalog-education.oracle.com/pls/certview/sharebadge?id=3181E101B87118A2D6D2899D74D821B07F39CF42E55438F6C39352792F8B9543))
+-  [SQL and Relational Databases 101]([https://REPLACE-WITH-YOUR-CERTIFICATE-LINK](https://courses.cognitiveclass.ai/certificates/14b8d13c541b4713a92d390a70384745))
 
 ---
 
-## 🛠️ Skill Sets
+##  Skill Sets
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -77,7 +75,7 @@ New Era University
 
 ---
 
-## 📫 Let's Connect
+##  Let's Connect
 
 I'm looking for opportunities to learn, contribute, and grow. If you have an internship, OJT, or entry-level role, or just want to talk tech, I'd love to hear from you!
 
